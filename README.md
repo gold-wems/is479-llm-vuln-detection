@@ -47,6 +47,10 @@ Pair accuracy / balanced recall / balanced precision, with the paper's values in
 - RQ1, DeepSeek V4.1 Flash: 0.10 / 0.53 / 0.53 (paper's DeepSeek: 0.14 / 0.51 / 0.52, Table 1)
 - RQ1, Qwen2.5-Coder 14B: 0.005 / 0.50 / 0.51 (paper's Qwen 32B: 0.07 / 0.52 / 0.52, Table 1)
 - RQ2 CoT-1, DeepSeek V4.1 Flash: 0.19 / 0.54 / 0.54 (paper's DeepSeek: 0.17 / 0.53 / 0.53, Table 2)
+- RQ2 CoT-2, DeepSeek V4.1 Flash: 0.16 / 0.53 / 0.54 (paper's DeepSeek: 0.15 / 0.53 / 0.54, Table 2)
+- RQ2 CWE-enhanced, DeepSeek V4.1 Flash: 0.05 / 0.52 / 0.55 (paper's DeepSeek: 0.18 / 0.55 / 0.55, Table 2)
+
+Share of functions labeled vulnerable, DeepSeek (paper's Table 3 in brackets): basic 47% (81%), CoT-1 35% (72%), CoT-2 31% (80%), CWE-enhanced 11% (40%).
 
 ## Notes
 

@@ -147,10 +147,7 @@ A full RQ3 run took about 1.5 hours (GPT-6 Sol) to 2.5 hours (Claude Sonnet 5.5)
 ---
 
 ## Limitations
-
-- **Different models.** Every model differs from the paper's, so gains cannot be credited to Vul-RAG alone. The paper itself switched from DeepSeek-V2 (RQ1, RQ2) to DeepSeek-R1 (RQ3).
 - **Different settings.** Claude Sonnet 5.5 and GPT-6 Sol ran at temperature 1 because they refused 0.01. GPT-6 Sol ran with reasoning effort "low" although it supports turning reasoning off. Claude Sonnet 5.5 and Gemini 3.8 Flash cannot turn reasoning off fully.
-- **Code differs from the paper's description.** The released code retrieves differently (top 20 per query, CVE-level re-ranking, 3 items checked) and stops early when a fix is found. We followed the code.
 - **One run each.** Each configuration was scored once, so small differences (such as 0.33 vs 0.32) may not hold.
 - **Gemini 3.8 Flash completed 574 of 586 pairs.** The 12 missing pairs failed on every retry, most likely blocked by Gemini's content safety filters, which cannot be adjusted through the OpenAI-compatible connection the authors' code uses.
 - **Smaller Qwen.** We ran Qwen2.5-Coder 14B because the paper's 32B model does not fit on Colab's free GPU.

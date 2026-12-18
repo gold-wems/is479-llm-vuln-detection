@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite the original Vul-RAG paper."
+title: "Using Vul-RAG for LLM-Based Vulnerability Detection: A Replication Study"
+authors:
+  - family-names: Wems
+    given-names: Gold
+    affiliation: "University of Maryland, Baltimore County"
+  - family-names: Sampath
+    given-names: Sreedevi
+    affiliation: "University of Maryland, Baltimore County"
+date-released: 2026-12-18
+repository-code: "https://github.com/gold-wems/is479-llm-vuln-detection"
+type: software
+references:
+  - type: article
+    title: "Vul-RAG: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG"
+    authors:
+      - family-names: Du
+        given-names: X.
+    journal: "ACM Transactions on Software Engineering and Methodology"
+    year: 2026
+    doi: "10.1145/3797277"

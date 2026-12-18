@@ -12,7 +12,7 @@ Details behind the results: what was kept, what changed, and every known differe
 
 ## What changed
 
-All edits are in `utils/llm_client.py`, the authors' model-connection file.
+Only the models. The notebooks call the authors' scripts unchanged; to reach the newer models, they adjust connection settings in the authors' model-connection file, `utils/llm_client.py`.
 
 | Run | Change | Why |
 |---|---|---|
@@ -33,7 +33,9 @@ All edits are in `utils/llm_client.py`, the authors' model-connection file.
 
 The authors' example commands use temperature 0.01; the paper does not state one.
 
-## Differences between the paper and the released code
+## Where the authors' code differs from their paper
+
+These are differences inside the authors' own package, between what their paper describes and what their released scripts do. We ran the scripts as released.
 
 1. **Retrieval engine.** The paper names Elasticsearch (p. 8); the code computes the same BM25 ranking with the `rank-bm25` Python library (`utils/bm25_retriever.py`).
 2. **Retrieval and re-ranking.** The paper retrieves the top 10 items for each of three queries (code, purpose, behavior), re-ranks with Reciprocal Rank Fusion and keeps the top 10 (Section 4.2). The code retrieves the top 20 per query, reduces results to CVE IDs, ranks CVEs by the sum of their rank positions, keeps the top 3 CVEs and checks at most 3 items (`vulnerability_detect.py`, lines 178 to 265).

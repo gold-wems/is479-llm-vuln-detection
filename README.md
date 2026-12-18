@@ -104,7 +104,9 @@ We used the **authors' own replication package**, [KnowledgeRAG4LLMVulD](https:/
 | Temperature | Not stated (authors' commands use 0.01) | 0.01; Claude Sonnet 5.5 and GPT-6 Sol refused 0.01 and ran at their default of 1 |
 | Scoring | Authors' `evaluate_result.py` | Same |
 
-The only code edits are in the authors' model-connection file, `utils/llm_client.py`: pointing each model to its provider, turning DeepSeek's thinking off, and adding a Gemini connection in the authors' style. Prompts, retrieval, the decision rule and scoring are untouched. Every difference between the paper's description and the released code is listed in [`docs/replication_notes.md`](docs/replication_notes.md).
+**We wrote no experiment code of our own.** Our two notebooks only download the authors' package, set up Google Colab and call the authors' scripts. To use newer models, the notebooks adjust the model connection settings in the authors' `utils/llm_client.py`: which provider each model is sent to, DeepSeek's thinking switch, and a Gemini connection written in the authors' style. The authors' prompts, retrieval, decision rule and scoring run exactly as released.
+
+The authors' released code works a little differently from how their paper describes it (for example, how many knowledge items it retrieves). We ran the code as released. These differences are listed in [`docs/replication_notes.md`](docs/replication_notes.md).
 
 ---
 

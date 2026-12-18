@@ -1,2 +1,8 @@
+# Libraries the authors' Vul-RAG scripts need (pinned as in their requirements.txt,
+# commit 38aa707). The notebooks install these in Google Colab automatically.
 openai==1.78.0
-tqdm
+rank-bm25==0.2.2
+tqdm==4.67.1
+# The authors pin spacy==3.8.5; Colab's newer Python cannot install it, so the
+# runs used Colab's preinstalled spaCy 3.8.18 with the en_core_web_sm model.
+spacy>=3.8.5

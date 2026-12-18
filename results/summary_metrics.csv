@@ -1,0 +1,9 @@
+rq,method,model,TP,FN,TN,FP,pair_right,pair_both_vulnerable,pair_both_not_vulnerable,pair_backwards,pair_total,pair_accuracy,balanced_recall,balanced_precision,share_labeled_vulnerable,paper_model,paper_pair_accuracy,paper_balanced_recall,paper_balanced_precision
+RQ1,Basic prompt,DeepSeek V4.1 Flash,293,293,328,258,57,236,271,22,586,0.097,0.53,0.53,0.47,DeepSeek-V2,0.14,0.51,0.52
+RQ1,Basic prompt,Qwen2.5-Coder 14B,14,572,573,13,3,11,570,2,586,0.005,0.501,0.509,0.023,Qwen2.5-Coder-32B,0.07,0.52,0.52
+RQ2,CoT-1,DeepSeek V4.1 Flash,227,359,405,181,111,116,294,65,586,0.189,0.539,0.543,0.348,DeepSeek-V2,0.17,0.53,0.53
+RQ2,CoT-2,DeepSeek V4.1 Flash,202,384,424,162,92,110,332,52,586,0.157,0.534,0.54,0.311,DeepSeek-V2,0.15,0.53,0.54
+RQ2,CWE-enhanced,DeepSeek V4.1 Flash,77,509,531,55,30,47,501,8,586,0.051,0.519,0.547,0.113,DeepSeek-V2,0.18,0.55,0.55
+RQ3,Vul-RAG,Claude Sonnet 5.5,228,358,538,48,195,33,343,15,586,0.333,0.654,0.713,0.235,Claude Sonnet 3.5,0.27,0.61,0.62
+RQ3,Vul-RAG,GPT-6 Sol,315,271,454,132,224,91,230,41,586,0.382,0.656,0.665,0.381,GPT-4o,0.32,0.58,0.63
+RQ3,Vul-RAG,Gemini 3.8 Flash,308,266,447,127,221,87,226,40,574,0.385,0.658,0.667,0.379,(not tested in paper),,,
